@@ -4,9 +4,9 @@ This means the plugin isn't starting up correctly on your server, usually this c
 
 #### Ensure plugin directory structure is correct
 
-This plugin has a different directory structure to other plugins, so it is very easy to install it incorrectly. Ensure the plugin directory looks like this:
+Ensure the plugin directory looks like this:
 
-![](https://i.imgur.com/v0XiACv.png)
+![](https://i.imgur.com/yA6yMnF.png)
 
 If there is no ```Contents``` folder under ```Plug-ins\KissNetwork.bundle```, re-install the plugin and make sure you move the ```KissNetwork.bundle``` folder out of the zip file and into your ```Plug-ins``` folder.
 
