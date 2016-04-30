@@ -45,13 +45,13 @@
 ---
 ##### Allow Adult Content
 - **Enabled:** Allows Adult Content to be viewed
-- **Disabled(_default_):** Checks against contents _Genre_ list for adult themed genres. Current [block list](Contents/Code/__init__.py#L35).
+- **Disabled(_default_):** Checks against contents _Genre_ list for adult themed genres. Current [block list](https://github.com/Twoure/KissNetwork.bundle/blob/master/Contents/Code/__init__.py#L35).
   - Will provide a popup whenever an Adult themed video/comic/manga is accessed providing feedback as to why the content is blocked
   - Fails with KissCartoon because it does not have Adult themed _Genres_ but does have Adult content
 
 ---
 ##### Enable Developer Tools
-- **Enabled:** Show Developer Tools Menu located in [About / Help](#about--help) section
+- **Enabled:** Show Developer Tools Menu located in [About / Help](about--help) section
 - **Disabled(_default_):** Developer Tools Menu remains hidden
 - Is only available to PMS admin regardless of enabled/disabled
 
@@ -60,7 +60,7 @@
 - Authenticate admin user through Plex.tv if Plex Media Server does not have Plex Home enabled
 - **Enabled:** Auth against `https://plex.tv/user/account`
   - Use if PMS is _NOT_ setup as _Plex Home_
-  - If plex.tv is down then this authentication will fail, locking the admin out from channel [Preferences](#preferences), [Updater](#updater), and [DevTools](#developer-tools) section
+  - If plex.tv is down then this authentication will fail, locking the admin out from channel [Preferences](#preferences), [Updater](updater), and [DevTools](#developer-tools) section
     - If this happens, open `Plug-in Support/Preferences/com.plexapp.plugins.kissnetwork.xml` and set `plextv` section to `false`. Save and exit file.
     - **Note 1:** if PMS is not setup as _Plex Home_ then admin features will now be available to all shared users
     - **Note 2:** when plex.tv comes online again, make sure to re-enable _Auth Admin Trough Plex.tv_ to ensure shared users are not allowed admin access
