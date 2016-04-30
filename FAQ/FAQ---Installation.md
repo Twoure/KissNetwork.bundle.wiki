@@ -1,10 +1,10 @@
 ### 1. Why isn't this plugin visible under "Channels" on my server?
-This means the plugin isn't starting up correctly on your server, usually this can be fixed with one (or a combination) of the following solutions.
+This means the channel isn't starting up correctly on your server, usually this can be fixed with one (or a combination) of the following solutions.
 
 #### Ensure plugin directory structure is correct
 Ensure the plugin directory looks like this:
 
-![](https://i.imgur.com/yA6yMnF.png)
+![](https://i.imgur.com/IGXLdHf.png)
 
 If there is no `Contents` folder under `Plug-ins\KissNetwork.bundle`, re-install the plugin and make sure you move the `KissNetwork.bundle` folder out of the zip file and into your `Plug-ins` folder.
 
@@ -22,18 +22,6 @@ The plugin may fail to start if you haven't correctly set the permissions on `Ki
 2. Restart Plex Media Server
 
 **Note:** Depending on your setup, the `plex` user may be named something else. You can check the owner of the `Plex Media Server` process with `ps aux | grep "Plex Media Server"`
-
-#### Perform a clean re-install of the plugin
-Dropping the latest `KissNetwork.bundle` into your `Plug-ins` folder (and replacing the existing files) can result in conflicting files causing the plugin to crash on startup.
-
-Try following these steps to re-install the plugin cleanly:
-
-1. Shutdown Plex Media Server
-2. Delete the current `Plug-ins\KissNetwork.bundle` folder
-3. Download the latest release of the plugin (available [here](https://github.com/Twoure/KissNetwork.bundle/releases))
-4. Extract the downloaded zip file
-5. Move the `KissNetwork.bundle` folder into your `Plug-ins` folder
-6. Start Plex Media Server
 
 #### Report the issue
 If the plugin still isn't visible after attempting the above solutions, post an issue [here](https://github.com/Twoure/KissNetwork.bundle/issues) with links to the following files (uploaded to pastebin, dropbox, etc..):
