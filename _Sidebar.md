@@ -1,6 +1,6 @@
-[**Configuration**](Configuration)  
-
 [**Installation**](Installation)  
+
+[**Configuration**](Configuration)  
 
 [**FAQ**](FAQ)  
 [General](FAQ---General)  
