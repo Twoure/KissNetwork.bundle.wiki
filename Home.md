@@ -12,6 +12,6 @@ The **KissNetwork bundle** is a single channel for the [Plex Media Server](https
 
 ## Navigation
 - [Installation](Installation)
-- [Configuration](Configuration)
+- [Preferences](Preferences)
 - [FAQ](FAQ)
 - [Support](Support)
