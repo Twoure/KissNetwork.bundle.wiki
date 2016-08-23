@@ -25,11 +25,6 @@
 - **Update Anime Headers:** Update Anime Headers in the `Header_Dict` file only
 - **Update... :** Same for Drama, Cartoon, Comic, and Manga
 
-- Select a Default Video Server from the drop-down list
-- Currently supported servers: KissNetwork(_default_), [Openload](https://openload.co/), [Stream](https://stream.moe/)
-  - Default behavior: Use GoogleVideo links when available, otherwise try using the provided links
-  - If a server other than _KissNetwork_ is selected: Use selected video server, and default to GoogleVideo links when selected server fails.
-
 ---
 ##### Reset Dict cfscrape Test Key
 - Delete test key and then force the channel to retake the cfscrape test.
