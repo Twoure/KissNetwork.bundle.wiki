@@ -18,9 +18,20 @@
   - Default behavior: Use GoogleVideo links when available, otherwise try using the provided links
   - If a server other than _KissNetwork_ is selected: Use selected video server, and default to GoogleVideo links when selected server fails.
 
+---
 ##### Hide "Clear Bookmarks"
 - **Enabled:** Hide the _Clear Bookmarks_ function within Main Bookmarks menu and sub-menus
 - **Disabled(_default_):** Allow the _Clear Bookmarks_ function within Main Bookmarks menu and sub-menus
+
+---
+##### Use "Custom Bookmarks Backup Path"
+- **Enabled:** Use [Custom Bookmarks Backup Path](#custom-bookmarks-backup-path) to store bookmark backup json files
+- **Disabled(_default_):** Use default path, located within the channel's support directory
+
+---
+##### Custom Bookmarks Backup Path
+- Custom user path to save bookmark backup json files
+- Plex must have read/write permissions to use an external directory, otherwise backup path will fallback to default location
 
 ---
 ##### Force Redirect (disables remote play)
@@ -46,7 +57,7 @@
 
 ---
 ##### Enable Developer Tools
-- **Enabled:** Show Developer Tools Menu located in [About / Help](#about--help) section
+- **Enabled:** Show Developer Tools Menu located in About / Help section
 - **Disabled(_default_):** Developer Tools Menu remains hidden
 - Is only available to PMS admin regardless of enabled/disabled
 
