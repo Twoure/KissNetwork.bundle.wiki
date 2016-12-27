@@ -1,9 +1,10 @@
-i[**Home**](Home) > [**Preferences**](Preferences)  
+[**Home**](Home) > [**Preferences**](Preferences)  
 
 - [Simple UI](#simple-ui)
 - [Sort List by...](#sort-list-by)
 - [View Anime, Cartoon, Comic, Drama, Manga](#view-anime-cartoon-comic-drama-manga)
 - [Preferred Video Server](#preferred-video-server)
+- [Search all sites together](#search-all-sites-together)
 - [Hide "Clear Bookmarks"](#hide-clear-bookmarks)
 - [Use "Custom Bookmarks Backup Path"](#use-custom-bookmarks-backup-path)
 - [Custom Bookmarks Backup Path](#custom-bookmarks-backup-path)

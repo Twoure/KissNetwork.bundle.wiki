@@ -14,9 +14,14 @@
 ---
 ##### Preferred Video Server
 - Select a Default Video Server from the drop-down list
-- Currently supported servers: KissNetwork(_default_), [Openload](https://openload.co/), [Stream](https://stream.moe/)
+- Currently supported servers: KissNetwork(_default_), [Openload](https://openload.co/), ~~[Stream](https://stream.moe/)~~
   - Default behavior: Use GoogleVideo links when available, otherwise try using the provided links
   - If a server other than _KissNetwork_ is selected: Use selected video server, and default to GoogleVideo links when selected server fails.
+
+---
+##### Search all sites together
+- **Enabled:** Check all sites before results are returned.  This will removed categories with empty results but will slow down search when sites preform a header refresh.
+- **Disabled(_default_):** Do not search all sites at once, instead check a site only when asked.
 
 ---
 ##### Hide "Clear Bookmarks"
