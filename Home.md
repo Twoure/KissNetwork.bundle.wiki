@@ -6,7 +6,7 @@ This wiki is the main source of documentation for users, providing details on ho
 The **KissNetwork bundle** is a single channel for the [Plex Media Server](https://plex.tv/) (PMS) to view content from the following websites:
 - [Kissanime.ru](http://kissanime.ru/)
 - [Kissasian.com](http://kissasian.com/)
-- [Kisscartoon.me](http://kisscartoon.me/)
+- [Kisscartoon.se](http://kisscartoon.se/)
 - [Kissmanga.com](http://kissmanga.com/)
 - [ReadComicOnline.to](http://readcomiconline.to/)
 
