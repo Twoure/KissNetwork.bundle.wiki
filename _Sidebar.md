@@ -9,6 +9,6 @@
 [Video](FAQ---Video)  
 
 [**Support**](Support)  
-[Log-files](Log-files)  
-[Data-files](Data-files)  
-[Reporting-an-issue](Reporting-an-issue)  
+[Log files](Log-files)  
+[Data files](Data-files)  
+[Reporting an issue](Reporting-an-issue)  
